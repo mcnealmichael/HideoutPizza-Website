@@ -1,73 +1,55 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="utf-8">
+  <title>Hideout Pizza - Home</title>
 
-	<head>
-		<meta charset="utf-8">
-		<title>Hideout Pizza - Home Page</title>
-		<link rel="stylesheet" th:href="@{/css/styles.css}">
-		<script src="https://kit.fontawesome.com/d0fd4265ac.js" crossorigin="anonymous"></script>
-	</head>
+  <!-- CSS -->
+  <link rel="stylesheet" th:href="@{/css/styles.css}">
 
-	<body>
-	
-		<section id="header">
-			<a href="#"><img th:src="@{/images/Logo.png}" alt=""></a>
+  <!-- Font Awesome -->
+  <script src="https://kit.fontawesome.com/d0fd4265ac.js" crossorigin="anonymous"></script>
+</head>
 
-			<div>
-				<ul id="nav">	
-					<li><a class="active" th:href="@{index}">Home</a></li>
-					<li><a th:href="@{aboutus}">About Us</a></li>
-					<li><a th:href="@{history}">History</a></li>
-					<li><a th:href="@{menu}">Menu</a></li>
-					<li><a th:href="@{chef}">Chef</a></li>
-					<li><a th:href="@{orders}">Order</a></li>
-					<li><a th:href="@{contactus}">Contact Us</a></li>
-					<li><a th:href="@{signin}">Sign-In</a></li>
-					<li><a th:href="@{register}">Register</a></li>
-					<li><a th:href="@{location}">Locations</a></li>
-					<li><a th:href="@{cart}"><i class="fa-solid fa-cart-shopping"></i></a></li>
-				</ul>
-			</div>
-		</section>
+<body>
 
-		<section>
-			<h1>Best place in Fort Wayne to bring the entire family!</h1>
-			<h2>We have a large dinning room for parties</h2>
-			<h2>Starting at $75!</h2>
-			<li><a href="party.html"><button class="partyButton">Book Now!</button></a></li>
-		</section>
+<!-- Header Fragment -->
+<div th:replace="~{fragments/header :: header(activePage='home')}"></div>
 
-		<section class="features">
-			<div>
-				<h2>Arcade Games</h2>
-				<img th:src="@{/images/arcade.jpeg}" alt="">
-			</div>
+<!-- Main Content -->
+<section>
+  <h1>Best place in Fort Wayne to bring the entire family!</h1>
+  <h2>We have a large dining room for parties</h2>
+  <h2>Starting at $75!</h2>
+  <ul>
+    <li>
+      <a th:href="@{/party}">
+        <button class="partyButton">Book Now!</button>
+      </a>
+    </li>
+  </ul>
+</section>
 
-			<div>
-				<h2>Parties</h2>
-				<img th:src="@{/images/party.jpeg}" alt="">
-			</div>
-		</section>
+<section class="features">
+  <div>
+    <h2>Arcade Games</h2>
+    <img th:src="@{/images/arcade.jpeg}" alt="Arcade Games">
+  </div>
 
-		<section class="features2">
-			<div>
-				<img th:src="@{/images/pizza_types.jpeg}" alt="">
-			</div>
-		</section>
+  <div>
+    <h2>Parties</h2>
+    <img th:src="@{/images/party.jpeg}" alt="Party Rooms">
+  </div>
+</section>
 
-		<footer>
-			<p>
-				<a th:href="@{/index}">Home</a> | 
-				<a th:href="@{aboutus}">About Us</a> | 
-				<a th:href="@{history}">History</a> | 
-				<a th:href="@{menu}">Menu</a> | 
-				<a th:href="@{chef}">Chef</a> | 
-				<a th:href="@{orders}">Online Ordering</a> | 
-				<a th:href="@{contactus}">Contact Us</a> |
-				<a th:href="@{signin}">Sign-In</a> |
-				<a th:href="@{register}">Register</a> |
-				<a th:href="@{location}">Locations</a>
-			</p>
-		</footer>
-	</body>
+<section class="features2">
+  <div>
+    <img th:src="@{/images/pizza_types.jpeg}" alt="Pizza Types">
+  </div>
+</section>
+
+<!-- Footer Fragment -->
+<div th:replace="~{fragments/footer :: footer}"></div>
+
+</body>
 </html>

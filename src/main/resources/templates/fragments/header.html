@@ -1,0 +1,76 @@
+<header th:fragment="header(activePage)">
+  <a th:href="@{/}">
+    <img th:src="@{/images/Logo.png}" alt="Hideout Pizza Logo">
+  </a>
+
+  <nav>
+    <ul id="nav">
+      <li>
+        <a th:href="@{index}"
+           th:classappend="${activePage == 'home'} ? 'active'">
+          Home
+        </a>
+      </li>
+      <li>
+        <a th:href="@{aboutus}"
+           th:classappend="${activePage == 'about'} ? 'active'">
+          About Us
+        </a>
+      </li>
+      <li>
+        <a th:href="@{history}"
+           th:classappend="${activePage == 'history'} ? 'active'">
+          History
+        </a>
+      </li>
+      <li>
+        <a th:href="@{menu}"
+           th:classappend="${activePage == 'menu'} ? 'active'">
+          Menu
+        </a>
+      </li>
+      <li>
+        <a th:href="@{chef}"
+           th:classappend="${activePage == 'chef'} ? 'active'">
+          Chef
+        </a>
+      </li>
+      <li>
+        <a th:href="@{orders}"
+           th:classappend="${activePage == 'orders'} ? 'active'">
+          Order
+        </a>
+      </li>
+      <li>
+        <a th:href="@{contactus}"
+           th:classappend="${activePage == 'contact'} ? 'active'">
+          Contact Us
+        </a>
+      </li>
+      <li>
+        <a th:href="@{signin}"
+           th:classappend="${activePage == 'signin'} ? 'active'">
+          Sign-In
+        </a>
+      </li>
+      <li>
+        <a th:href="@{register}"
+           th:classappend="${activePage == 'register'} ? 'active'">
+          Register
+        </a>
+      </li>
+      <li>
+        <a th:href="@{location}"
+           th:classappend="${activePage == 'location'} ? 'active'">
+          Locations
+        </a>
+      </li>
+      <li>
+        <a th:href="@{cart}">
+          <i class="fa-solid fa-cart-shopping"></i>
+        </a>
+      </li>
+    </ul>
+  </nav>
+</header>
+
