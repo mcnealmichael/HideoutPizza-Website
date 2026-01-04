@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+
+	<head>
+		<meta charset="utf-8">
+		<title>Hideout Pizza - Orders</title>
+		<link th:href="@{/css/styles.css}" rel="stylesheet" type="text/css">
+		<script src="https://kit.fontawesome.com/d0fd4265ac.js" crossorigin="anonymous"></script>
+
+		<style>
+			form {
+			margin: 0 auto;
+			width: 60%;
+			background-color: #fff;
+			border: solid 2px;
+			border-radius: 5px;
+			box-shadow: 5px 5px 5px 5px #201f1f;
+			}
+
+			label {
+				width: 150px;
+				display: inline-block;
+				text-align: right;
+			}
+
+
+			h5 {
+				text-indent: 100px;
+				font-size: 14pt;
+				color: #a52a2a;
+			}
+
+			input[type=submit] {
+				background-color: #a52a2a;
+				color: #ffffff;
+				border-radius: 5px;
+				margin-left: 44%;
+			}
+
+			input[type=submit]:hover {
+				background-color: #4d4a4a;
+				color: #000000;
+			}
+
+			select {
+			    background-color: #a52a2a;
+			    color: #ffffff;
+			    border-radius: 5px;
+			}			
+
+			#cutintosquares {
+				width: 300px;
+				font-weight: bold;
+				font-size: 12pt;
+			}
+
+			h2, h3 {
+			color: #a52a2a;
+			}
+
+			h2, h3 {
+			text-indent: 10px;
+			}
+
+			#h5indent {
+			text-indent: 10px;
+			}
+
+			h4 {
+			display: inline-block;
+			margin: 5%;
+			margin-top: 0%;
+			}
+
+			#instructionslabel {
+			width: 100%;
+			font-weight: bold;
+			color: #fff;
+			text-align: center;
+			font-size: 14pt;
+			}
+
+			#ol {
+			display: inline-block;
+			margin-left: 39%;
+			color: #fff;
+			}
+		</style>
+	</head>
+
+	<body>
+		<section id="header">
+			<a href="#"><img src="images/Logo.png" alt=""></a>
+
+			<div>
+				<ul id="nav">	
+					<li><a href="index.html">Home</a></li>
+					<li><a href="aboutus.html">About Us</a></li>
+					<li><a href="history.html">History</a></li>
+					<li><a href="menu.html">Menu</a></li>
+					<li><a href="chef.html">Chef</a></li>
+					<li><a class="active" href="orders.html">Order</a></li>
+					<li><a href="contactus.html">Contact Us</a></li>
+					<li><a href="signin.html">Sign-In</a></li>
+					<li><a href="register.html">Register</a></li>
+					<li><a href="location.html">Locations</a></li>
+					<li><a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a></li>
+				</ul>
+			</div>
+		</section>
+
+		<main class="mainForm">
+
+			<label id="instructionslabel">Instructions for placing an order:</label><br>
+
+				<ol id="ol">
+					<li>Select the crust size</li>
+					<li>Select the sauce amount</li>
+					<li>Select the cheese amount</li>
+					<li>Choose up to 6 toppings</li>
+					<li>Choose whether or not to have the pizza cut into squares</li>
+					<li>Select the amount of slices</li>
+					<li>Add the order to the cart</li>
+				</ol>
+			<form>
+				<h2>Select Your Options Below:</h2><br>
+
+				<label>Crust Size:</label>
+				<select required>
+					<option value="">Select One</option>
+					<option value="small">Small</option>
+					<option value="medium">Medium</option>
+					<option value="large">Large</option>
+					<option value="extra large">Extra Large</option>
+				</select>
+				
+
+				<label>Sauce Amount:</label>
+				<select required>
+					<option value="">Select One</option>
+					<option value="no sauce">None</option>
+					<option value="light sauce">Light</option>
+					<option value="regular sauce">Regular</option>
+					<option value="extra sauce">Extra</option>
+				</select>
+				
+
+				<label>Cheese Amount:</label>
+				<select required>
+					<option value="">Select One</option>
+					<option value="no cheese">None</option>
+					<option value="lite cheese">Light</option>
+					<option value="regular cheese">Regular</option>
+					<option value="extra cheese">Extra</option>
+				</select>
+				
+
+				<h3>Choose Up To 6 Toppings</h3>
+
+				<h4>**We recommend no more than 6 toppings as pizza will not fully cook with more than 6**</h4>
+
+				<div class="order">
+					<span>
+						<h5>Meat</h5>
+						
+						<label>Pepperoni</label>
+						<input type="checkbox" name="topping" value="pepperoni"><br>
+									<label>Sausage</label>
+						<input type="checkbox" name="topping" value="sausage"><br>
+									<label>Beef</label>
+						<input type="checkbox" name="topping" value="beef"><br>
+									<label>Bacon</label>
+						<input type="checkbox" name="topping" value="bacon"><br>
+						<label>Chicken</label>
+						<input type="checkbox" name="topping" value="chicken"><br>
+						<label>Ham</label>
+						<input type="checkbox" name="topping" value="ham"><br>
+						<label>Sardines</label>
+						<input type="checkbox" name="topping" value="sardines">
+					</span>
+
+					<span>
+						<h5>Vegetables</h5>
+						<label>Lettuce</label>
+						<input type="checkbox" name="topping" value="lettuce"><br>
+									<label>Tomatos</label>
+						<input type="checkbox" name="topping" value="tomato"><br>
+									<label>Onions</label>
+						<input type="checkbox" name="topping" value="onion"><br>
+									<label>Mushrooms</label>
+						<input type="checkbox" name="topping" value="mushroom"><br>
+						<label>Spinach</label>
+						<input type="checkbox" name="topping" value="Spinach"><br>
+						<label>Olives</label>
+						<input type="checkbox" name="topping" value="olive">
+					</span>
+				
+					<span class="singleSpan">
+						<h5 id="h5indent">How would you like your pizza cut?</h5>
+						
+						<label>Regular</label>
+						<input type="radio" name="slice type" value="regular"><br>
+						<label>Square</label>
+						<input type="radio" name="slice type" value="square">
+						<br><br>
+
+						<label style="font-weight: bold;">Slices:</label>
+						<select required>
+							<option value="">Select One</option>
+							<option value="8">8</option>
+							<option value="10">10</option>
+							<option value="12">12</option>
+						</select>
+					</span>
+				</div>
+				<br><br>
+
+				<input type="submit" value="Add to Cart"><br><br>
+			</form>
+		</main>
+
+		<footer>
+			<p>
+				<a href="index.html">Home</a> | 
+				<a href="aboutus.html">About Us</a> | 
+				<a href="history.html">History</a> | 
+				<a href="menu.html">Menu</a> | 
+				<a href="chef.html">Chef</a> | 
+				<a href="orders.html">Online Ordering</a> | 
+				<a href="contactus.html">Contact Us</a> |
+				<a href="signin.html">Sign-In</a> |
+				<a href="register.html">Register</a> |
+				<a href="location.html">Locations</a>
+			</p>
+		</footer>
+	</body>
+</html>

@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+
+	<head>
+		<meta charset="utf-8">
+		<title>Hideout Pizza - Contact Us</title>
+		<link th:href="@{/css/styles.css}" rel="stylesheet" type="text/css">
+		<script src="https://kit.fontawesome.com/d0fd4265ac.js" crossorigin="anonymous"></script>
+
+		<style>
+			form {
+			margin: 0 auto;
+			background-color: rgba(255, 255, 255, 0.711);
+			border: solid 2px;
+			border-radius: 5px;
+			box-shadow: 5px 5px 5px 5px #201f1f;
+			width: 65%;
+			}
+
+			input, textarea {
+			color: #000000;
+			}
+
+			input[type=radio], input[type=checkbox] {
+			box-shadow: none;
+			}
+
+			label {
+			color: #000000;
+			text-align: right;
+			padding-left: 10px;
+			width: 150px;
+			display: inline-block;
+			}
+
+			fieldset {
+			color: #a52a2a;
+			border-color: #a52a2a;
+			}
+
+			legend {
+			font-size: 16pt;
+			font-weight: bold;
+			}
+
+			input[type=submit] {
+			float: right;
+			background-color: #a52a2a;
+			color: #ffffff;
+			border-radius: 5px;
+			}
+
+			input[type=reset] {
+			float: left;
+			background-color: #a52a2a;
+			color: #ffffff;
+			border-radius: 5px;
+			}
+
+			input[type=submit]:hover, input[type=reset]:hover {
+			background-color: #4d4a4a;
+			color: #000000;
+			}
+
+			input[type=number] {
+			background-color: #8a8a8a;
+			color: #000000;
+			}
+			
+			#contactinfo {
+			text-align: center; 
+			font-size: 14pt;
+			color: #fff;
+			}
+			
+			h2 {
+			text-align: center; 
+			color: #fff;
+			}
+
+			h3 {
+			color: #a52a2a;
+			}
+
+			#h3 {
+			text-align: center;
+			}
+
+			.passcode {
+			margin-left: 45%;
+			}
+			
+			select {
+			background-color: #a52a2a;
+			color: #ffffff;
+			border-radius: 5px;
+			}
+			
+			#commentsheading {
+			font-weight: bold;
+			text-align: left;
+			}
+
+			.centercontent {
+			text-align: center;
+			}
+
+			textarea {
+			width: 40%;
+			margin-left: 30%;
+			}
+
+			.input {
+			width: 40%;
+			margin-left: 30%;
+			}
+
+			em {
+			margin-left: 40%;
+			}
+
+			.checkboxlabel {
+			margin-left: 35%;
+			display: inline-block;
+			}
+		</style>
+	</head>
+
+	<body>
+		<section id="header">
+			<a href="#"><img src="images/Logo.png" alt=""></a>
+
+			<div>
+				<ul id="nav">	
+					<li><a href="index.html">Home</a></li>
+					<li><a href="aboutus.html">About Us</a></li>
+					<li><a href="history.html">History</a></li>
+					<li><a href="menu.html">Menu</a></li>
+					<li><a href="chef.html">Chef</a></li>
+					<li><a href="orders.html">Order</a></li>
+					<li><a class="active" href="contactus.html">Contact Us</a></li>
+					<li><a href="signin.html">Sign-In</a></li>
+					<li><a href="register.html">Register</a></li>
+					<li><a href="location.html">Locations</a></li>
+					<li><a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a></li>
+				</ul>
+			</div>
+		</section>
+
+		<main>
+			<h2>Our Contact Info:</h2>
+
+			<p id="contactinfo">Hideout Pizza<br>
+			125 West Columbia Street<br>
+			Fort Wayne, IN  46802<br>
+			(260)422-0000<br>
+			<a href="mailto:hideoutpizza@gmail.com">hideoutpizza@gmail.com</a></p>
+			<br>
+
+			<h2>Tell Us What You Think</h2>
+
+			<form action="#" method="post" autocomplete="on">
+				<fieldset>
+					<legend>Contact Information</legend>
+					<select name="title">
+						<option value="none">Select One</option>
+						<option value="mr">Mr.</option>
+						<option value="ms">Ms.</option>
+						<option value="mrs">Mrs.</option>
+						<option value="dr">Dr.</option>
+					</select> 
+					<br><br>
+					
+                    			<label>First Name:</label>
+					<input type="text" name="first_name" required>
+				
+				    	<label>Last Name:</label>
+					<input type="text" name="last_name">
+					<br><br><br>
+
+                    			<label>Email:</label>
+					<input type="email" name="email" autocomplete="off" required>
+                    
+                    			<label>Phone Number:</label>
+					<input type="tel" name="phone_number" required><br><br>
+
+					<h3>Mailing Address:</h3>
+					
+					<label>Street Address:</label>
+					<input type="text" name="address"><br><br>
+
+                    			<label>City:</label>
+					<input type="text" name="city">
+    
+					<label>State:</label>
+					<select name="state">
+						<option value="none">Select One</option>
+						<option value="illinois">IL</option>
+						<option value="indiana">IN</option>
+						<option value="kentucky">KY</option>
+						<option value="michigan">MI</option>
+						<option value="ohio">OH</option>
+						<option value="wisconsin">WI</option>
+					</select>
+
+                    			<label>Zipcode:</label>
+					<input type="text" name="zipcode"><br><br>
+
+					<div class="contactForm">
+						<span>
+							<h3>Gender:</h3>
+							
+									<label>Male</label>
+							<input type="radio" name="gender" value="male"><br>
+							<label>Female</label>
+							<input type="radio" name="gender" value="female"><br>
+							<label>Prefer not to say</label>
+							<input type="radio" name="gender" value="prefer not to say">
+						</span>
+
+						<span>
+							<h3 class="contactFormH3">Age:</h3>
+							
+							<label>Under 18</label>
+							<input type="radio" name="age" value="under 18"><br>
+							<label>18-34</label>
+							<input type="radio" name="age" value="18-34"><br>
+							<label>35-50</label>
+							<input type="radio" name="age" value="35-50"><br>
+							<label>51-65</label>
+							<input type="radio" name="age" value="51-65"><br>
+							<label>65 and Older</label>
+							<input type="radio" name="age" value="65 and older"><br>
+							<label>Prefer not to say</label>
+							<input type="radio" name="age" value="none">
+						</span>
+					</div>
+				</fieldset>
+			
+				<h3 class="centercontent">What toppings do you enjoy on your pizza?</h3>
+				
+				<em>check all that apply:</em><br><br>
+                    
+                    		<label class="checkboxlabel">Pepperoni</label>
+				<input type="checkbox" name="topping" value="pepperoni"><br><br>
+                    		<label class="checkboxlabel">Sausage</label>
+				<input type="checkbox" name="topping" value="sausage"><br><br>
+                    		<label class="checkboxlabel">Cheese</label>
+				<input type="checkbox" name="topping" value="cheese"><br><br>
+                   		<label class="checkboxlabel">Other</label>
+				<input type="checkbox" name="topping" value="other"><br><br>
+
+					
+				<h3 class="centercontent">What other toppings do you enjoy on your pizza?</h3>
+
+				<input class="input" type="text" name="last_vist">
+				<br><br><br>
+
+				<h3 class="centercontent">What did you order during your last visit to our Pizzeria?</h3>
+
+				<input class="input" type="text" name="other_toppings">
+				<br><br><br><br>
+
+				<textarea name="comments" rows="10" cols="30">Comments:</textarea>
+				<br><br><br>
+			
+				<input type="reset" class="ClearFormButton" value=" Clear Form ">
+
+				<input type="submit" value=" Submit Form ">
+					
+				
+			</form>
+
+		</main>
+
+		<footer>
+			<p>
+				<a href="index.html">Home</a> | 
+				<a href="aboutus.html">About Us</a> | 
+				<a href="history.html">History</a> | 
+				<a href="menu.html">Menu</a> | 
+				<a href="chef.html">Chef</a> | 
+				<a href="orders.html">Online Ordering</a> | 
+				<a href="contactus.html">Contact Us</a> |
+				<a href="signin.html">Sign-In</a> |
+				<a href="register.html">Register</a> |
+				<a href="location.html">Locations</a>
+			</p>
+		</footer>
+
+		<script>
+			function myFunction() {
+				var inpObj = document.getElementById("id1");
+				if (inpObj.checkValidity() == false) {
+					document.getElementById("passcode").innerHTML = inpObj.validationMessage;
+				}
+				else {
+					document.getElementById("passcode").innerHTML = "Passcode Valid";
+				}
+			}
+		</script>
+
+	</body>
+</html>

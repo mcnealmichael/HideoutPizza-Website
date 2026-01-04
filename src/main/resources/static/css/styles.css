@@ -1,0 +1,329 @@
+@charset "utf-8";
+
+body {
+background-color: #2F3035;
+background-image: url("/images/image.jpeg");
+background-repeat: no-repeat;
+background-size: cover;
+font-family: Arial, Tahoma, Sans-serif;
+color: #000000;
+}
+
+h1 {
+color: #ffffff;
+}
+
+#header {
+display: flex;
+align-items: center;
+justify-content: space-between;
+padding: 0 30px;
+}
+
+#container {
+    width: 100%;
+}
+
+#current {
+background-color: #aaaaaa;
+box-shadow: 2px 2px 1px #999999 inset;
+}
+
+.main {
+width: 80%;
+float: left;
+padding: 5px;
+margin-left: 10%; 
+font-family: Arial, Tahoma, Sans-serif;
+color: #fff;
+border-radius: 5px;
+background-color: #2f30357d;
+justify-content: center;
+padding-bottom: 40px;
+margin: 40px 150px;
+font-size: 20px;
+}
+
+table {
+    color: #000;
+}
+
+.partyButton {
+    justify-content: center;
+    align-items: center;
+    margin-left: 47%;
+    padding: 10px;
+    background-color: #6060fc;
+}
+
+.partyButton:hover {
+    background-color: #0000ff;
+}
+
+.partyForm {
+    background-color: rgba(255, 255, 255, 0.831);
+    margin-left: 18%;
+    align-items: center;
+    display: inline-block;
+    padding: 30px;
+    margin-bottom: 40px;
+}
+
+.partyForm h1 {
+    color: #000;
+}
+
+.partySubmit {
+    margin-left: 45%;
+    background-color: #800000;
+    color: #fff;
+    font-size: 20px;
+}
+
+.signInForm {
+    background-color: rgba(255, 255, 255, 0.785);
+    text-align: center;
+    padding: 40px;
+    margin: 40px 300px;
+    justify-content: center;
+}
+
+.signInForm div {
+    padding: 20px;
+}
+
+.signInForm div label {
+    font-size: 20px;
+}
+
+.signInForm div input {
+    font-size: 20px;
+}
+
+.signInForm button {
+    font-size: 20px;
+    background-color: #800000;
+    color: #fff;
+}
+
+h1 {
+    font-size: 40px;
+    text-align: center;
+}
+
+h2 {
+    font-size: 40px;
+    text-align: center;
+    color: #fff;
+}
+
+.features {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    justify-content: center;
+}
+
+.features img {
+    height: 300px;
+    width: 100%;
+    margin-top: 60px;
+}
+
+.features div {
+    margin: 10px 40px;
+}
+
+.features div h2 {
+    margin: 0px;
+    color: #60fc7d;
+}
+
+.features2 {
+    margin: 50px;
+}
+
+.features2 img {
+    height: 300px;
+    width: 100%;
+}
+
+footer {
+background-color: rgba(255, 255, 255, 0.588);
+clear: both;
+color: #000;
+text-align: center;
+margin-left: 10%;
+padding: 5px;
+font-size: 12pt;
+width: 80%;
+margin-top: 40px;
+}
+
+footer a {
+color: #000;
+}
+
+footer a:hover {
+color: #0000ff;
+}
+
+#nav {
+display: flex;
+align-items: center;
+justify-content: center;
+}
+
+#nav li {
+list-style: none;
+padding: 0 12px;
+word-wrap: none;
+}
+
+#nav li a {
+text-decoration: none;
+font-size: 17px;
+font-weight: 600;
+color: #fff;
+transition: o.3 ease;
+}
+
+#nav li a:hover, #nav li a.active {
+    color: gray;
+}
+
+table {
+border: 2px solid #800000;
+background-color: #fff;
+width: 100%;
+}
+
+table tr th, table, tr td {
+border: 2px solid #800000;
+}
+
+#tablefont {
+font-family: "Times New Roman", "MV Boli", "Tempus Sans ITC";
+font-size: 14pt;
+}
+
+.tabledescription {
+text-align: left; 
+padding-left: 340px;
+}
+
+.mainForm {
+    margin-bottom: 40px;
+}
+
+.mainForm form {
+    background-color: rgba(255, 255, 255, 0.813);
+    color: #000;
+}
+
+.mainForm form h3 {
+    text-align: center;
+}
+
+.order {
+display: flex;
+}
+
+.singleSpan h5 {
+    margin-left: 70px;
+}
+
+.contactForm {
+    display: flex;
+}
+
+.contactFormH3 {
+    margin-left: 70px;
+}
+
+.register {
+    margin: 0px 150px;
+    background-color: rgba(255, 255, 255, 0.794);
+}
+
+.register label {
+    color: #000000;
+	text-align: right;
+	padding-left: 10px;
+	width: 150px;
+	display: inline-block;
+}
+
+.registerButton {
+    margin-left: 45%;
+    font-size: 20px;
+    margin-top: 20px;
+}
+
+.partyForm label {
+    color: #000000;
+	text-align: right;
+	padding-left: 10px;
+	width: 150px;
+	display: inline-block;
+}
+
+.location {
+    text-align: center;
+    color: #fff;
+    margin: 40px;
+    font-size: 20px;
+}
+
+.map {
+    margin-left: 30%;
+}
+
+.cartTable {
+    width: 80%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    white-space: nowrap;
+    background-color: rgba(255, 255, 255, 0.721);
+    margin-left: 10.5%;
+}
+
+.cartTable thead tr {
+    font-weight: bold;
+    border-bottom: #000;
+}
+
+.cartTable td:nth-child(1) {
+    width: 25px;
+    text-align: center;
+    border: none;
+}
+
+.cartTable td:nth-child(2) {
+    width: 150px;
+    text-align: center;
+    border: none;
+}
+
+.cartTable td:nth-child(3) {
+    width: 20px;
+    text-align: center;
+    border: none;
+}
+
+.cartTable td:nth-child(3) input {
+    width: 40px;
+    padding: 10px 5px;
+}
+
+.cartTable td:nth-child(4) {
+    width: 50px;
+    text-align: center;
+    border: none;
+}
+
+.cartTable button {
+    font-size: 20px;
+    background-color: #800000;
+    color: #fff;
+}
